@@ -2,9 +2,9 @@
   <strong>简体中文</strong> | <a href="./README.en.md">English</a>
 </p>
 
-# PoE2Mac — 《流放之路 2》Mac 国际服简体中文 & 繁体中文汉化助手
+# PoE2Mac — 《流放之路 2》Mac 国际服永久免费简体中文 & 繁体中文汉化助手
 
-> **唯一官网与免费直下入口：** 👉 **[https://poe2mac.com](https://poe2mac.com)**  
+> **永久免费 · 免注册 · 免加群直下：** 👉 **[https://poe2mac.com](https://poe2mac.com)**  
 > **图文教程与情报库：** [安装与 macOS 放行教程](https://poe2mac.com/guide/install/) · [每日更新日志](./CHANGELOG.md) · [Mac BUG 解决库](https://poe2mac.com/mac-bugs/) · [PoE 2 中文 BD 构筑榜](https://poe2mac.com/builds/)
 
 **PoE2Mac**（`poe2mac.com`）是专为 **Apple Silicon 原生 macOS 国际服《流放之路 2 / Path of Exile 2》** 打造的免费零终端中文汉化分发与攻略站。无需安装 `.NET`、无需敲终端命令行、无需 CrossOver 或虚拟机转译，提供原生 macOS `.dmg` 图形化安装包，同时支持**简体中文版 v1** 与 **繁体中文版**，完整保留原始 `Content.ggpk` 支持随时一键还原。

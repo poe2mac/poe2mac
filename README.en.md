@@ -2,9 +2,9 @@
   <a href="./README.md">简体中文</a> | <strong>English</strong>
 </p>
 
-# PoE2Mac — Path of Exile 2 Native macOS Simplified & Traditional Chinese Localization Helper
+# PoE2Mac — 100% Free Path of Exile 2 Native macOS Simplified & Traditional Chinese Localization Helper
 
-> **Official Website & Free Direct Download:** 👉 **[https://poe2mac.com](https://poe2mac.com)**  
+> **100% Free · No Registration · Direct Download:** 👉 **[https://poe2mac.com](https://poe2mac.com)**  
 > **Guides & Resources:** [Installation & macOS Gatekeeper Guide](https://poe2mac.com/guide/install/) · [Daily Changelog (中文)](./CHANGELOG.md) · [macOS Bug Fixes](https://poe2mac.com/mac-bugs/) · [PoE 2 Build Guides](https://poe2mac.com/builds/)
 
 **PoE2Mac** (`poe2mac.com`) is a free, zero-terminal localization & community guide hub built specifically for the **official Apple Silicon native macOS Global client** of *Path of Exile 2*. No `.NET` installation, no terminal commands, and no CrossOver/Wine wrappers required — just drag-and-drop native `.dmg` helpers supporting both **Simplified Chinese (v1)** and **Traditional Chinese**, with your original `Content.ggpk` safely backed up for 1-click restore.
